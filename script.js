@@ -59,14 +59,14 @@ backdrop.addEventListener("click", closeCartDrawer);
 
 function renderCart() {
   cartCount.textContent = cart.length;
-  cartTotal.textContent = `${cart.reduce((sum, item) => sum + item.price, 0).toLocaleString("ar-SA")} ر.س`;
+  cartTotal.textContent = `$${cart.reduce((sum, item) => sum + item.price, 0).toLocaleString("en-US")}`;
 
   if (!cart.length) {
     cartItems.innerHTML = `
       <div class="empty-cart">
         <span>✦</span>
-        <p>سلتك فارغة حالياً</p>
-        <small>أضف قطعاً جميلة لتبدأ رحلتك</small>
+        <p>Your cart is empty</p>
+        <small>Add beautiful pieces to begin your journey</small>
       </div>`;
     return;
   }
@@ -77,9 +77,9 @@ function renderCart() {
         <div class="cart-item">
           <div>
             <h3>${item.name}</h3>
-            <p>${item.price.toLocaleString("ar-SA")} ر.س</p>
+            <p>$${item.price.toLocaleString("en-US")}</p>
           </div>
-          <button class="remove-item" data-index="${index}" aria-label="حذف ${item.name}">حذف</button>
+          <button class="remove-item" data-index="${index}" aria-label="Remove ${item.name}">Remove</button>
         </div>`
     )
     .join("");

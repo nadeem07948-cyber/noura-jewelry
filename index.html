@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="نورا — مجوهرات فاخرة صُممت لتخلد لحظاتك." />
-    <title>نورا | مجوهرات فاخرة</title>
+    <meta name="description" content="Noura — fine jewelry designed to make every moment timeless." />
+    <title>Noura | Fine Jewelry</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="navbar" id="navbar">
-      <a class="brand" href="#home" aria-label="نورا - الصفحة الرئيسية">
+      <a class="brand" href="#home" aria-label="Noura - Home">
         <span class="brand-mark">N</span>
-        <span class="brand-name">نورا</span>
+        <span class="brand-name">NOURA</span>
       </a>
 
-      <nav class="nav-links" id="navLinks" aria-label="القائمة الرئيسية">
-        <a href="#home">الرئيسية</a>
-        <a href="#products">المجوهرات</a>
-        <a href="#story">قصتنا</a>
-        <a href="#contact">تواصل معنا</a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#products">Jewelry</a>
+        <a href="#story">Our Story</a>
+        <a href="#contact">Contact</a>
       </nav>
 
       <div class="nav-actions">
-        <button class="icon-button menu-button" id="menuButton" aria-label="فتح القائمة" aria-expanded="false">
+        <button class="icon-button menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
         </button>
-        <button class="icon-button cart-button" id="cartButton" aria-label="فتح سلة التسوق">
+        <button class="icon-button cart-button" id="cartButton" aria-label="Open shopping cart">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Zm3 0V6a3 3 0 0 1 6 0v2" /></svg>
           <span class="cart-count" id="cartCount">0</span>
         </button>
@@ -39,215 +39,215 @@
       <section class="hero" id="home">
         <div class="hero-overlay"></div>
         <div class="hero-content reveal">
-          <p class="eyebrow">مجموعة الخلود 2026</p>
-          <h1>أشياء جميلة،<br /><em>تُخلّد اللحظات.</em></h1>
-          <p class="hero-description">مجوهرات مصنوعة بحب، لتتألّق بها في كل لحظة وتبقى معك إلى الأبد.</p>
+          <p class="eyebrow">The Eternal Collection 2026</p>
+          <h1>Beautiful things,<br /><em>made timeless.</em></h1>
+          <p class="hero-description">Fine jewelry crafted with love, to shine in every moment and stay with you forever.</p>
           <a class="primary-button" href="#products">
-            تسوق المجموعة
+            Shop the Collection
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
           </a>
         </div>
-        <a class="scroll-cue" href="#products" aria-label="انتقل إلى المنتجات">
-          <span>اكتشف</span>
+        <a class="scroll-cue" href="#products" aria-label="Go to products">
+          <span>Discover</span>
           <i></i>
         </a>
       </section>
 
       <section class="products-section" id="products">
         <div class="section-heading reveal">
-          <p class="eyebrow dark">اختياراتنا المميزة</p>
-          <h2>قطع تُحكى عنها</h2>
-          <p>مجموعة مختارة بعناية من القطع التي تجمع بين أناقة التصميم ودقة الحرفية.</p>
+          <p class="eyebrow dark">Our Curated Selection</p>
+          <h2>Pieces to Talk About</h2>
+          <p>A carefully curated collection where elegant design meets exceptional craftsmanship.</p>
         </div>
 
-        <div class="filters reveal" role="group" aria-label="تصفية المنتجات">
-          <button class="filter active" data-filter="all">الكل</button>
-          <button class="filter" data-filter="rings">خواتم</button>
-          <button class="filter" data-filter="necklaces">عقود</button>
-          <button class="filter" data-filter="bracelets">أساور</button>
-          <button class="filter" data-filter="watches">ساعات</button>
+        <div class="filters reveal" role="group" aria-label="Filter products">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="rings">Rings</button>
+          <button class="filter" data-filter="necklaces">Necklaces</button>
+          <button class="filter" data-filter="bracelets">Bracelets</button>
+          <button class="filter" data-filter="watches">Watches</button>
         </div>
 
         <div class="product-grid" id="productGrid">
           <article class="product-card reveal" data-category="rings">
             <div class="product-image">
-              <span class="badge">الأكثر مبيعاً</span>
-              <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=85" alt="خاتم ذهب مرصع بالألماس" />
-              <button class="quick-add" data-name="خاتم نور" data-price="3200" aria-label="أضف خاتم نور إلى السلة">+</button>
+              <span class="badge">Best Seller</span>
+              <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=85" alt="Diamond-set gold ring" />
+              <button class="quick-add" data-name="Noura Ring" data-price="3200" aria-label="Add Noura Ring to cart">+</button>
             </div>
             <div class="product-info">
-              <p>خواتم</p>
-              <h3>خاتم نور</h3>
-              <span>3,200 ر.س</span>
+              <p>Rings</p>
+              <h3>Noura Ring</h3>
+              <span>$3,200</span>
             </div>
           </article>
 
           <article class="product-card reveal" data-category="necklaces">
             <div class="product-image">
-              <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=85" alt="عقد ذهب رقيق" />
-              <button class="quick-add" data-name="عقد سحاب" data-price="2450" aria-label="أضف عقد سحاب إلى السلة">+</button>
+              <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=85" alt="Delicate gold necklace" />
+              <button class="quick-add" data-name="Cloud Necklace" data-price="2450" aria-label="Add Cloud Necklace to cart">+</button>
             </div>
             <div class="product-info">
-              <p>عقود</p>
-              <h3>عقد سحاب</h3>
-              <span>2,450 ر.س</span>
+              <p>Necklaces</p>
+              <h3>Cloud Necklace</h3>
+              <span>$2,450</span>
             </div>
           </article>
 
           <article class="product-card reveal" data-category="bracelets">
             <div class="product-image">
-              <span class="badge">جديد</span>
-              <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=85" alt="سوار ذهب فاخر" />
-              <button class="quick-add" data-name="سوار ليل" data-price="1850" aria-label="أضف سوار ليل إلى السلة">+</button>
+              <span class="badge">New</span>
+              <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=85" alt="Luxury gold bracelet" />
+              <button class="quick-add" data-name="Midnight Bracelet" data-price="1850" aria-label="Add Midnight Bracelet to cart">+</button>
             </div>
             <div class="product-info">
-              <p>أساور</p>
-              <h3>سوار ليل</h3>
-              <span>1,850 ر.س</span>
+              <p>Bracelets</p>
+              <h3>Midnight Bracelet</h3>
+              <span>$1,850</span>
             </div>
           </article>
 
           <article class="product-card reveal" data-category="watches">
             <div class="product-image">
-              <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=85" alt="ساعة ذهبية أنيقة" />
-              <button class="quick-add" data-name="ساعة أميرة" data-price="5800" aria-label="أضف ساعة أميرة إلى السلة">+</button>
+              <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=85" alt="Elegant gold watch" />
+              <button class="quick-add" data-name="Princess Watch" data-price="5800" aria-label="Add Princess Watch to cart">+</button>
             </div>
             <div class="product-info">
-              <p>ساعات</p>
-              <h3>ساعة أميرة</h3>
-              <span>5,800 ر.س</span>
+              <p>Watches</p>
+              <h3>Princess Watch</h3>
+              <span>$5,800</span>
             </div>
           </article>
 
           <article class="product-card reveal" data-category="rings">
             <div class="product-image">
-              <img src="https://images.unsplash.com/photo-1603561596112-db1d4d140b8c?auto=format&fit=crop&w=900&q=85" alt="خاتم ذهب بتصميم عصري" />
-              <button class="quick-add" data-name="خاتم غيمة" data-price="2100" aria-label="أضف خاتم غيمة إلى السلة">+</button>
+              <img src="https://images.unsplash.com/photo-1603561596112-db1d4d140b8c?auto=format&fit=crop&w=900&q=85" alt="Modern gold ring" />
+              <button class="quick-add" data-name="Mist Ring" data-price="2100" aria-label="Add Mist Ring to cart">+</button>
             </div>
             <div class="product-info">
-              <p>خواتم</p>
-              <h3>خاتم غيمة</h3>
-              <span>2,100 ر.س</span>
+              <p>Rings</p>
+              <h3>Mist Ring</h3>
+              <span>$2,100</span>
             </div>
           </article>
 
           <article class="product-card reveal" data-category="necklaces">
             <div class="product-image">
-              <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=85" alt="قلادة ذهبية فاخرة" />
-              <button class="quick-add" data-name="قلادة رحيق" data-price="3950" aria-label="أضف قلادة رحيق إلى السلة">+</button>
+              <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=85" alt="Luxury gold pendant" />
+              <button class="quick-add" data-name="Nectar Pendant" data-price="3950" aria-label="Add Nectar Pendant to cart">+</button>
             </div>
             <div class="product-info">
-              <p>عقود</p>
-              <h3>قلادة رحيق</h3>
-              <span>3,950 ر.س</span>
+              <p>Necklaces</p>
+              <h3>Nectar Pendant</h3>
+              <span>$3,950</span>
             </div>
           </article>
 
           <article class="product-card reveal" data-category="rings">
             <div class="product-image">
-              <span class="badge">جديد</span>
-              <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=1200&q=90" alt="خاتم ذهب عيار 18 مرصع بألماس" />
-              <button class="quick-add" data-name="خاتم قمر" data-price="4250" aria-label="أضف خاتم قمر إلى السلة">+</button>
+              <span class="badge">New</span>
+              <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=1200&q=90" alt="18K gold diamond ring" />
+              <button class="quick-add" data-name="Moon Ring" data-price="4250" aria-label="Add Moon Ring to cart">+</button>
             </div>
             <div class="product-info">
-              <p>خواتم</p>
-              <h3>خاتم قمر</h3>
-              <span>4,250 ر.س</span>
-              <small>خاتم ذهب عيار 18 مرصع بألماس أبيض بتصميم ناعم يلتقط الضوء.</small>
+              <p>Rings</p>
+              <h3>Moon Ring</h3>
+              <span>$4,250</span>
+              <small>An 18K gold ring set with white diamonds and a delicate light-catching design.</small>
             </div>
           </article>
 
           <article class="product-card reveal" data-category="rings">
             <div class="product-image">
-              <img src="https://images.unsplash.com/photo-1615655406736-b37c4fabf923?auto=format&fit=crop&w=1200&q=90" alt="خاتم ذهب أبيض بتصميم عصري" />
-              <button class="quick-add" data-name="خاتم لمسة" data-price="3650" aria-label="أضف خاتم لمسة إلى السلة">+</button>
+              <img src="https://images.unsplash.com/photo-1615655406736-b37c4fabf923?auto=format&fit=crop&w=1200&q=90" alt="Modern white gold ring" />
+              <button class="quick-add" data-name="Touch Ring" data-price="3650" aria-label="Add Touch Ring to cart">+</button>
             </div>
             <div class="product-info">
-              <p>خواتم</p>
-              <h3>خاتم لمسة</h3>
-              <span>3,650 ر.س</span>
-              <small>تصميم عصري من الذهب الأبيض مع حجر مركزي يضيف بريقاً هادئاً.</small>
+              <p>Rings</p>
+              <h3>Touch Ring</h3>
+              <span>$3,650</span>
+              <small>A modern white-gold design with a central stone for understated brilliance.</small>
             </div>
           </article>
 
           <article class="product-card reveal" data-category="rings">
             <div class="product-image">
-              <img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=1200&q=90" alt="خاتم ذهب فاخر مرصع بالألماس" />
-              <button class="quick-add" data-name="خاتم ريان" data-price="5100" aria-label="أضف خاتم ريان إلى السلة">+</button>
+              <img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=1200&q=90" alt="Luxury diamond-set gold ring" />
+              <button class="quick-add" data-name="Radiance Ring" data-price="5100" aria-label="Add Radiance Ring to cart">+</button>
             </div>
             <div class="product-info">
-              <p>خواتم</p>
-              <h3>خاتم ريان</h3>
-              <span>5,100 ر.س</span>
-              <small>خاتم فاخر بتفاصيل ألماس متدرجة، صُمم ليلمع في كل مناسبة.</small>
+              <p>Rings</p>
+              <h3>Radiance Ring</h3>
+              <span>$5,100</span>
+              <small>A luxurious ring with graduated diamond details, designed to shine at every occasion.</small>
             </div>
           </article>
 
           <article class="product-card reveal" data-category="rings">
             <div class="product-image">
-              <span class="badge">حصري</span>
-              <img src="https://images.unsplash.com/photo-1627293509201-cd0c780043e6?auto=format&fit=crop&w=1200&q=90" alt="خاتم ذهب بتفاصيل دقيقة" />
-              <button class="quick-add" data-name="خاتم ورد" data-price="2890" aria-label="أضف خاتم ورد إلى السلة">+</button>
+              <span class="badge">Exclusive</span>
+              <img src="https://images.unsplash.com/photo-1627293509201-cd0c780043e6?auto=format&fit=crop&w=1200&q=90" alt="Fine-detail gold ring" />
+              <button class="quick-add" data-name="Rose Ring" data-price="2890" aria-label="Add Rose Ring to cart">+</button>
             </div>
             <div class="product-info">
-              <p>خواتم</p>
-              <h3>خاتم ورد</h3>
-              <span>2,890 ر.س</span>
-              <small>خطوط رقيقة وحجر وردي دافئ يمنحان هذه القطعة أناقة رومانسية.</small>
+              <p>Rings</p>
+              <h3>Rose Ring</h3>
+              <span>$2,890</span>
+              <small>Fine lines and a warm pink stone give this piece romantic elegance.</small>
             </div>
           </article>
 
           <article class="product-card reveal" data-category="necklaces">
             <div class="product-image">
-              <span class="badge">جديد</span>
-              <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1200&q=90" alt="عقد ذهب رقيق مرصع بالألماس" />
-              <button class="quick-add" data-name="عقد نجمة" data-price="4850" aria-label="أضف عقد نجمة إلى السلة">+</button>
+              <span class="badge">New</span>
+              <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1200&q=90" alt="Delicate diamond-set gold necklace" />
+              <button class="quick-add" data-name="Starlight Necklace" data-price="4850" aria-label="Add Starlight Necklace to cart">+</button>
             </div>
             <div class="product-info">
-              <p>عقود</p>
-              <h3>عقد نجمة</h3>
-              <span>4,850 ر.س</span>
-              <small>عقد ذهب رقيق بتعليقة ألماس متلألئة، مثالي للإطلالات الهادئة.</small>
+              <p>Necklaces</p>
+              <h3>Starlight Necklace</h3>
+              <span>$4,850</span>
+              <small>A delicate gold necklace with a sparkling diamond pendant for refined evenings.</small>
             </div>
           </article>
 
           <article class="product-card reveal" data-category="necklaces">
             <div class="product-image">
-              <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1200&q=90" alt="قلادة ذهبية بتصميم أنيق" />
-              <button class="quick-add" data-name="عقد درّة" data-price="5350" aria-label="أضف عقد درّة إلى السلة">+</button>
+              <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1200&q=90" alt="Elegant gold pendant" />
+              <button class="quick-add" data-name="Pearl Necklace" data-price="5350" aria-label="Add Pearl Necklace to cart">+</button>
             </div>
             <div class="product-info">
-              <p>عقود</p>
-              <h3>عقد درّة</h3>
-              <span>5,350 ر.س</span>
-              <small>قلادة ذهبية بلمسة كلاسيكية وتفصيل مركزي يجمع الفخامة والبساطة.</small>
+              <p>Necklaces</p>
+              <h3>Pearl Necklace</h3>
+              <span>$5,350</span>
+              <small>A classic gold pendant with a central detail that balances luxury and simplicity.</small>
             </div>
           </article>
 
           <article class="product-card reveal" data-category="necklaces">
             <div class="product-image">
-              <img src="https://images.unsplash.com/photo-1599459183200-59c7687a0275?auto=format&fit=crop&w=1200&q=90" alt="عقد ذهب بتعليقة ماسية" />
-              <button class="quick-add" data-name="عقد شذا" data-price="3970" aria-label="أضف عقد شذا إلى السلة">+</button>
+              <img src="https://images.unsplash.com/photo-1599459183200-59c7687a0275?auto=format&fit=crop&w=1200&q=90" alt="Gold necklace with diamond pendant" />
+              <button class="quick-add" data-name="Scent Necklace" data-price="3970" aria-label="Add Scent Necklace to cart">+</button>
             </div>
             <div class="product-info">
-              <p>عقود</p>
-              <h3>عقد شذا</h3>
-              <span>3,970 ر.س</span>
-              <small>سلسلة ذهب ناعمة بتعليقة ماسية صغيرة تمنحك بريقاً يومياً راقياً.</small>
+              <p>Necklaces</p>
+              <h3>Scent Necklace</h3>
+              <span>$3,970</span>
+              <small>A soft gold chain with a petite diamond pendant for elegant everyday sparkle.</small>
             </div>
           </article>
 
           <article class="product-card reveal" data-category="necklaces">
             <div class="product-image">
-              <span class="badge">حصري</span>
-              <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1200&q=90" alt="قلادة ذهبية فاخرة بتصميم متدفق" />
-              <button class="quick-add" data-name="عقد زهر" data-price="6200" aria-label="أضف عقد زهر إلى السلة">+</button>
+              <span class="badge">Exclusive</span>
+              <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1200&q=90" alt="Luxury flowing gold necklace" />
+              <button class="quick-add" data-name="Bloom Necklace" data-price="6200" aria-label="Add Bloom Necklace to cart">+</button>
             </div>
             <div class="product-info">
-              <p>عقود</p>
-              <h3>عقد زهر</h3>
-              <span>6,200 ر.س</span>
-              <small>تصميم متدفق من الذهب الأصفر، بألماس متقنة لتكون قطعتك الأبرز.</small>
+              <p>Necklaces</p>
+              <h3>Bloom Necklace</h3>
+              <span>$6,200</span>
+              <small>A flowing yellow-gold design with exquisite diamonds to make a statement.</small>
             </div>
           </article>
         </div>
@@ -255,81 +255,81 @@
 
       <section class="story" id="story">
         <div class="story-image reveal">
-          <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=1200&q=85" alt="حرفي يصنع قطعة مجوهرات يدوياً" />
+          <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=1200&q=85" alt="Artisan crafting jewelry by hand" />
           <div class="image-note">
             <strong>25</strong>
-            <span>عاماً من الإتقان</span>
+            <span>Years of Craft</span>
           </div>
         </div>
         <div class="story-content reveal">
-          <p class="eyebrow dark">قصتنا</p>
-          <h2>نصنع الجمال،<br /><em>بإتقان يُرى.</em></h2>
-          <p>منذ عام 2001، نختار أفضل أنواع الذهب والألماس ونحوّلها إلى قطع تستحق أن تُروى. كل قطعة تمر عبر أيدٍ خبيرة وتفاصيل تُصنع بصبر وحب.</p>
+          <p class="eyebrow dark">Our Story</p>
+          <h2>We Craft Beauty,<br /><em>with visible precision.</em></h2>
+          <p>Since 2001, we select the finest gold and diamonds and transform them into pieces worth telling stories about. Every detail passes through expert hands with patience and care.</p>
           <div class="values">
-            <div><span>01</span><h3>ذهب أصيل</h3><p>مواد مختارة ومعتمدة، بجودة تضمن بقاء جمالها.</p></div>
-            <div><span>02</span><h3>حرفية يدوية</h3><p>تفاصيل دقيقة تُنفّذ على يد أمهر الحرفيين.</p></div>
-            <div><span>03</span><h3>ضمان مدى الحياة</h3><p>نعتني بقطعتك ونضمن جودة تصنيعها دائماً.</p></div>
+            <div><span>01</span><h3>Authentic Gold</h3><p>Certified materials chosen to preserve their beauty for generations.</p></div>
+            <div><span>02</span><h3>Handcrafted</h3><p>Fine details finished by our most skilled artisans.</p></div>
+            <div><span>03</span><h3>Lifetime Warranty</h3><p>We care for your piece and guarantee its craftsmanship forever.</p></div>
           </div>
         </div>
       </section>
 
       <section class="promise">
-        <p>مجوهرات تُحكى بها قصص، وتُخلّد بها لحظات</p>
+        <p>Jewelry that tells stories and makes moments timeless</p>
       </section>
     </main>
 
     <footer id="contact">
       <div class="footer-main">
         <div class="footer-brand">
-          <a class="brand brand-light" href="#home"><span class="brand-mark">N</span><span class="brand-name">نورا</span></a>
-          <p>نصنع مجوهرات فاخرة ترافقك في أجمل لحظاتك، وتبقى ذكراً يُروى.</p>
+          <a class="brand brand-light" href="#home"><span class="brand-mark">N</span><span class="brand-name">NOURA</span></a>
+          <p>Fine jewelry that accompanies you through your brightest moments and becomes a story to remember.</p>
         </div>
         <div>
-          <h3>روابط سريعة</h3>
-          <a href="#products">المجوهرات</a>
-          <a href="#story">قصتنا</a>
-          <a href="#contact">سياسة الضمان</a>
+          <h3>Quick Links</h3>
+          <a href="#products">Jewelry</a>
+          <a href="#story">Our Story</a>
+          <a href="#contact">Warranty Policy</a>
         </div>
         <div>
-          <h3>تواصل معنا</h3>
+          <h3>Contact Us</h3>
           <a href="tel:+966500000000">+966 50 000 0000</a>
           <a href="mailto:hello@noura.sa">hello@noura.sa</a>
-          <p>الرياض، المملكة العربية السعودية</p>
+          <p>Riyadh, Saudi Arabia</p>
         </div>
         <div>
-          <h3>تابعنا</h3>
+          <h3>Follow Us</h3>
           <div class="socials">
-            <a href="#" aria-label="إنستغرام">IG</a>
-            <a href="#" aria-label="سناب شات">SC</a>
-            <a href="#" aria-label="تيك توك">TK</a>
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Snapchat">SC</a>
+            <a href="#" aria-label="TikTok">TK</a>
           </div>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 نورا للمجوهرات. جميع الحقوق محفوظة.</p>
-        <p>صُنع بكل حب في المملكة العربية السعودية</p>
+        <p>© 2026 Noura Jewelry. All rights reserved.</p>
+        <p>Made with love in Saudi Arabia</p>
       </div>
     </footer>
 
     <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
       <div class="drawer-header">
-        <h2>سلة التسوق</h2>
-        <button class="icon-button" id="closeCart" aria-label="إغلاق السلة">×</button>
+        <h2>Shopping Cart</h2>
+        <button class="icon-button" id="closeCart" aria-label="Close cart">×</button>
       </div>
       <div class="cart-items" id="cartItems">
         <div class="empty-cart">
           <span>✦</span>
-          <p>سلتك فارغة حالياً</p>
-          <small>أضف قطعاً جميلة لتبدأ رحلتك</small>
+          <p>Your cart is empty</p>
+          <small>Add beautiful pieces to begin your journey</small>
         </div>
       </div>
       <div class="drawer-footer" id="drawerFooter">
-        <div><span>المجموع</span><strong id="cartTotal">0 ر.س</strong></div>
-        <button class="checkout-button">إتمام الطلب</button>
+        <div><span>Total</span><strong id="cartTotal">$0</strong></div>
+        <button class="checkout-button">Checkout</button>
       </div>
     </aside>
     <div class="backdrop" id="backdrop"></div>
-    <div class="toast" id="toast" role="status" aria-live="polite">تمت الإضافة إلى السلة</div>
+    <div class="toast" id="toast" role="status" aria-live="polite">Added to cart</div>
 
     <script src="script.js"></script>
   </body>
