@@ -59,7 +59,7 @@ backdrop.addEventListener("click", closeCartDrawer);
 
 function renderCart() {
   cartCount.textContent = cart.length;
-  cartTotal.textContent = `$${cart.reduce((sum, item) => sum + item.price, 0).toLocaleString("en-US")}`;
+  cartTotal.textContent = `JOD ${cart.reduce((sum, item) => sum + item.price, 0).toLocaleString("en-US")}`;
 
   if (!cart.length) {
     cartItems.innerHTML = `
@@ -77,7 +77,7 @@ function renderCart() {
         <div class="cart-item">
           <div>
             <h3>${item.name}</h3>
-            <p>$${item.price.toLocaleString("en-US")}</p>
+            <p>JOD ${item.price.toLocaleString("en-US")}</p>
           </div>
           <button class="remove-item" data-index="${index}" aria-label="Remove ${item.name}">Remove</button>
         </div>`
