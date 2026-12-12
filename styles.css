@@ -1,11 +1,11 @@
 :root {
-  --ink: #07172d;
-  --ivory: #0b2038;
-  --paper: #07172d;
-  --gold: #bd9655;
-  --gold-light: #d9bd85;
-  --muted: #b8c4d6;
-  --line: rgba(255, 255, 255, 0.14);
+  --ink: #041327;
+  --ivory: #0a3158;
+  --paper: #061d38;
+  --gold: #1768b0;
+  --gold-light: #62b5ff;
+  --muted: #a9cbea;
+  --line: rgba(128, 190, 255, 0.22);
 }
 
 * {
@@ -197,7 +197,7 @@ button {
 }
 
 .eyebrow.dark {
-  color: #94713d;
+  color: #62b5ff;
 }
 
 .hero h1 {
@@ -233,7 +233,7 @@ button {
 }
 
 .primary-button:hover {
-  background: #a98247;
+  background: #125587;
   transform: translateY(-2px);
 }
 
@@ -268,7 +268,7 @@ button {
 
 .products-section {
   padding: 110px clamp(24px, 6vw, 96px) 130px;
-  background: var(--paper);
+  background: linear-gradient(155deg, #061d38, #082a50);
 }
 
 .section-heading {
@@ -338,7 +338,7 @@ button {
   position: relative;
   aspect-ratio: 4 / 5;
   overflow: hidden;
-  background: #eee7dc;
+  background: #0a3158;
 }
 
 .product-image img {
@@ -373,8 +373,8 @@ button {
   height: 46px;
   border: 0;
   border-radius: 50%;
-  background: #fff;
-  color: var(--ink);
+  background: #1768b0;
+  color: #fff;
   font-size: 28px;
   line-height: 1;
   box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
@@ -392,7 +392,7 @@ button {
 }
 
 .product-info p {
-  color: #94713d;
+  color: #62b5ff;
   font-family: "Montserrat", sans-serif;
   font-size: 10px;
 }
@@ -422,7 +422,7 @@ button {
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: stretch;
-  background: var(--ivory);
+  background: linear-gradient(145deg, #0a3158, #061d38);
 }
 
 .story-image {
@@ -491,7 +491,7 @@ button {
 }
 
 .values span {
-  color: #94713d;
+  color: #62b5ff;
   font-family: "Montserrat", sans-serif;
   font-size: 10px;
 }
@@ -527,7 +527,7 @@ button {
 
 footer {
   padding: 80px clamp(24px, 6vw, 96px) 25px;
-  background: var(--ink);
+  background: linear-gradient(180deg, #041327, #06264a);
   color: rgba(255, 255, 255, 0.7);
 }
 
@@ -683,7 +683,7 @@ footer {
 .remove-item {
   border: 0;
   background: transparent;
-  color: #a04d42;
+  color: #62b5ff;
   font-size: 12px;
 }
 
@@ -699,7 +699,7 @@ footer {
 }
 
 .drawer-footer strong {
-  color: #94713d;
+  color: #62b5ff;
   font-family: "Montserrat", sans-serif;
   font-size: 14px;
 }
